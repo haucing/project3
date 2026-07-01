@@ -1,0 +1,32 @@
+.header{
+    text-align: center;
+    font-size:large;
+}
+
+
+
+.vm{
+    text-align: center;
+    margin-top: 10px;
+}
+p{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+.btn-center{
+    text-align: center;
+    margin-top: 20px;
+}
+ 
+ .about-link{
+    background-color:blue;
+    text-decoration: none;
+    color: white;padding: 10px;
+    border-radius: 10px;
+    width: auto;
+    display: inline-block;
+}
+.about-link:hover{
+    background-color: darkblue;
+}
